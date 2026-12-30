@@ -44,3 +44,6 @@ frontend/
   src/pages/                          pages : soignants, créneaux, absences, affectations, calendrier, génération
 docker-compose.yml                    base de données, backend et frontend
 ```
+## Auteurs
+
+Projet réalisé en équipe dans le cadre du cycle ingénieur IA & Big Data de l'EIGSI Casablanca.
